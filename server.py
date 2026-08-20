@@ -34,7 +34,10 @@ from pyngrok import ngrok, conf
 
 from survey_store import SurveyStore
 
-load_dotenv(dotenv_path="../../.env")
+# Load the repository-local .env first; fall back to a shared .env two levels up
+# when this example is checked out inside the wider Vobiz examples tree.
+load_dotenv()
+load_dotenv(dotenv_path="../../.env", override=False)
 
 HTTP_PORT = int(os.getenv("HTTP_PORT", "8000"))
 NGROK_AUTH_TOKEN = os.getenv("NGROK_AUTH_TOKEN", "")
