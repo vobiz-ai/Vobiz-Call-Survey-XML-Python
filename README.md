@@ -1,6 +1,6 @@
-# 05 — Customer Feedback Survey
+# Vobiz XML — Customer Feedback Survey
 
-A 3-question post-call DTMF survey. All responses are logged per call UUID and can be saved to a database or CRM.
+A Python sample app that uses Vobiz XML to run a 3-question post-call DTMF survey over the phone. All responses are logged per call UUID and can be saved to a database or CRM.
 
 ## Call Flow
 
@@ -81,3 +81,22 @@ python ../../make_call.py --to +91XXXXXXXXXX
 - `<Gather inputType="dtmf" numDigits="1" executionTimeout="10">` — collects each answer
 - `<Redirect>` — chains questions together
 - `<Hangup>` — ends after thank-you message
+
+---
+
+## Built by Team Vobiz
+
+[Vobiz](https://vobiz.ai) is a programmable voice & SIP-trunking platform for
+voice APIs, SIP trunking, and AI voice agents. This repository is built and
+maintained by the Vobiz team.
+
+**Maintainer:** Piyush Sahoo — [piyush@vobiz.ai](mailto:piyush@vobiz.ai) · [LinkedIn](https://www.linkedin.com/in/piyush-s713/)
+
+Questions, or want to talk through an integration? Open an issue on this repo,
+or reach out directly at [piyush@vobiz.ai](mailto:piyush@vobiz.ai).
+
+**Useful links:** [Docs](https://docs.vobiz.ai) · [API reference](https://docs.vobiz.ai/api-reference) · [Sign up](https://vobiz.ai)
+
+## License
+
+[MIT](./LICENSE) © Vobiz
