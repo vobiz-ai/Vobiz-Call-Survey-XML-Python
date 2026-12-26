@@ -147,5 +147,3 @@ Vobiz calls `/answer`, the `/survey-q1` to `/survey-q3` question and result rout
 ## License
 
 [MIT](./LICENSE) © Vobiz
-
-**Maintainer:** Piyush Sahoo · [LinkedIn](https://www.linkedin.com/in/piyush-s713/)
