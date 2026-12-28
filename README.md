@@ -41,8 +41,8 @@ A question with no answer is skipped.
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/vobiz-ai/Vobiz-Call-Survey-XML-Python.git
-cd Vobiz-Call-Survey-XML-Python
+git clone https://github.com/vobiz-ai/vobiz-xml-call-survey.git
+cd vobiz-xml-call-survey
 ```
 
 ### 2. Install the dependencies
@@ -133,14 +133,14 @@ Vobiz calls `/answer`, the `/survey-q1` to `/survey-q3` question and result rout
 
 - [Docs page for this example](https://www.vobiz.ai/docs/examples/vobiz-call-survey-xml-python)
 - [Reference](./REFERENCE.md): the full call flow, file layout, endpoints and customization notes
-- [Appointment reminder calls with VobizXML](https://github.com/vobiz-ai/-Vobiz-Appointment-reminder-XML-Python): another outbound call that collects one key press.
-- [Keypad phone number capture with VobizXML](https://github.com/vobiz-ai/Vobiz-Number-Capture-XML-Python): collect a multi-digit number from the keypad.
+- [Appointment reminder calls with VobizXML](https://github.com/vobiz-ai/vobiz-xml-appointment-reminder): another outbound call that collects one key press.
+- [Keypad phone number capture with VobizXML](https://github.com/vobiz-ai/vobiz-xml-number-capture): collect a multi-digit number from the keypad.
 - [Make an outbound call](https://www.vobiz.ai/docs/call/make-call): the Call API the server uses.
 - [Gather XML element: collect digits or speech](https://www.vobiz.ai/docs/xml/gather): every `<Gather>` attribute.
 
 ## Support
 
-- **A problem with this example:** [open an issue](https://github.com/vobiz-ai/Vobiz-Call-Survey-XML-Python/issues).
+- **A problem with this example:** [open an issue](https://github.com/vobiz-ai/vobiz-xml-call-survey/issues).
 - **Your account, your numbers or a live call:** in the [Vobiz Console](https://console.vobiz.ai), click **Support** > **Submit a Ticket**. Include the call UUID and the time of the call. Never share your Auth Token.
 - **Platform status:** [status.vobiz.ai](https://status.vobiz.ai)
 
